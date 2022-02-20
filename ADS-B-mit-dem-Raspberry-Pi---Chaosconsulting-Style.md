@@ -1,5 +1,3 @@
-# ADS-B mit dem Raspberry Pi - Chaosconsulting Style
-
 English version below
 
 Diese Anleitung ist aufgeteilt in mehrere Abschnitte:
