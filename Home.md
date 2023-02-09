@@ -1,4 +1,4 @@
-This is a how-to build a RaspberryPi based ADS-B, MLAT and AIS receiver.
+This is a how-to build a SDR based ADS-B, MLAT and AIS receiver.
 
 While there are many different ways to build such a system this is our take.
 
